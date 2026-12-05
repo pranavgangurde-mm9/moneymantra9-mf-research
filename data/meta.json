@@ -20,7 +20,7 @@
     "changeDiscovery": "Scheme operational-change news/search is discovery only and must be verified against official AMC/AMFI/SEBI notices."
   },
   "fastRefreshAt": "2026-12-05T04:32:12.005328+00:00",
-  "analyticsRefreshAt": "2026-12-04T02:34:41.311700+00:00",
+  "analyticsRefreshAt": "2026-12-05T09:49:35.402924+00:00",
   "analyticsCodes": 5395,
   "sourceHealth": {
     "scheme-csv-mirror": {
