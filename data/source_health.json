@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-16T14:52:04.165366+00:00",
+  "generatedAt": "2026-12-16T19:59:21.983874+00:00",
   "sources": {
     "scheme-csv-mirror": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/InertExpert2911/Mutual_Fund_Data/refs/heads/main/mutual_fund_data.csv",
       "http": 200,
       "bytes": 4783286,
-      "latencyMs": 768,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00",
+      "latencyMs": 413,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 16390
+    },
+    "amfi-navall": {
+      "ok": true,
+      "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+      "http": 200,
+      "bytes": 1538906,
+      "latencyMs": 2429,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 14529,
+      "latestDate": null
     },
     "mfapi-latest": {
       "ok": true,
       "url": "https://api.mfapi.in/mf/latest",
       "http": 200,
       "bytes": 11258812,
-      "latencyMs": 2771,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00",
+      "latencyMs": 3312,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 38140
-    },
-    "amfi-navall": {
-      "ok": true,
-      "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
-      "http": 200,
-      "bytes": 1540713,
-      "latencyMs": 3112,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00",
-      "records": 14543,
-      "latestDate": null
     },
     "mfdata-schemes": {
       "ok": false,
       "records": 0,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00",
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "url": "https://mfdata.in/api/v1/schemes",
       "pages": 1,
       "note": "Secondary coverage source"
     },
     "universe-reconcile": {
       "ok": true,
-      "records": 39958,
-      "newCodes": 23568,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00"
+      "records": 39959,
+      "newCodes": 23569,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "ter-tracker": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/captn3m0/india-mutual-fund-ter-tracker/refs/heads/main/data.csv",
       "http": 200,
-      "bytes": 243621,
-      "latencyMs": 115,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00",
+      "bytes": 243627,
+      "latencyMs": 181,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 2199
     },
     "amfi-aum-directory": {
@@ -57,8 +57,8 @@
       "url": "https://www.amfiindia.com/rss-feeds",
       "http": 200,
       "bytes": 339648,
-      "latencyMs": 8575,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00",
+      "latencyMs": 1536,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "schemeFeeds": 0
     },
     "amfi-fundwise-aum": {
@@ -66,242 +66,242 @@
       "url": "https://portal.amfiindia.com/rssNAV.aspx?fwise=y",
       "http": 200,
       "bytes": 61292,
-      "latencyMs": 1034,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00",
+      "latencyMs": 1069,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 0
     },
     "amfi-scheme-aum": {
       "ok": false,
       "records": 0,
       "feedsAttempted": 0,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00",
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "matchedFunds": 0
     },
     "sebi-mf-drafts": {
       "ok": true,
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=37&ssid=39",
       "http": 200,
-      "bytes": 36612,
-      "latencyMs": 2619,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 24
+      "bytes": 35655,
+      "latencyMs": 1165,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 22
     },
     "sebi-mf-registry": {
       "ok": true,
       "url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=23",
       "http": 200,
       "bytes": 99225,
-      "latencyMs": 934,
-      "checkedAt": "2026-12-16T09:54:38.161391+00:00",
+      "latencyMs": 546,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "registeredCount": 63
     },
     "amfi-nfo-rss": {
       "ok": true,
       "url": "https://portal.amfiindia.com/rssNAV.aspx?nfo=y",
       "http": 200,
-      "bytes": 27339,
-      "latencyMs": 1256,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 20
+      "bytes": 26001,
+      "latencyMs": 243,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 19
     },
     "amfi-nfo-page": {
       "ok": true,
       "url": "https://www.amfiindia.com/new-fund-offer",
       "http": 200,
-      "bytes": 161960,
-      "latencyMs": 1691,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "bytes": 161814,
+      "latencyMs": 953,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 0
-    },
-    "goodreturns-nfo": {
-      "ok": true,
-      "url": "https://www.goodreturns.in/mutual-funds/nfo/",
-      "http": 200,
-      "bytes": 776527,
-      "latencyMs": 157,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 26
     },
     "groww-nfo": {
       "ok": true,
       "url": "https://groww.in/nfo",
       "http": 200,
       "bytes": 132049,
-      "latencyMs": 487,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "latencyMs": 324,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 0
     },
     "5paisa-nfo": {
       "ok": true,
       "url": "https://www.5paisa.com/mutual-funds/nfo",
       "http": 200,
-      "bytes": 454521,
-      "latencyMs": 550,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "bytes": 457168,
+      "latencyMs": 366,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 26
+    },
+    "goodreturns-nfo": {
+      "ok": true,
+      "url": "https://www.goodreturns.in/mutual-funds/nfo/",
+      "http": 200,
+      "bytes": 776526,
+      "latencyMs": 516,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 26
+    },
+    "morningstar-nfo": {
+      "ok": true,
+      "url": "https://www.morningstar.in/nfo/nfolist.aspx",
+      "http": 200,
+      "bytes": 190975,
+      "latencyMs": 827,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 0
     },
     "hdfcsec-nfo": {
       "ok": true,
       "url": "https://www.hdfcsec.com/market/mutual-fund/new-fund-offer-nfo",
       "http": 200,
-      "bytes": 457417,
-      "latencyMs": 1070,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "bytes": 450229,
+      "latencyMs": 948,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 24
-    },
-    "icicidirect-nfo": {
-      "ok": false,
-      "url": "https://www.icicidirect.com/mutual-funds/nfo",
-      "error": "404 Client Error: Not Found for url: https://www.icicidirect.com/mutual-funds/nfo",
-      "latencyMs": 1961,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
-    },
-    "anandrathi-nfo": {
-      "ok": true,
-      "url": "https://anandrathi.com/nfo",
-      "http": 200,
-      "bytes": 539403,
-      "latencyMs": 929,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 8
-    },
-    "navindia-nfo": {
-      "ok": true,
-      "url": "https://www.navindia.com/",
-      "http": 200,
-      "bytes": 687,
-      "latencyMs": 1218,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 0
-    },
-    "indmoney-nfo": {
-      "ok": false,
-      "url": "https://www.indmoney.com/mutual-funds/nfo",
-      "error": "403 Client Error: Forbidden for url: https://www.indmoney.com/mutual-funds/nfo",
-      "latencyMs": 88,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
-    },
-    "etmoney-nfo": {
-      "ok": true,
-      "url": "https://www.etmoney.com/mutual-funds/nfo",
-      "http": 200,
-      "bytes": 201013,
-      "latencyMs": 829,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 15
-    },
-    "angelone-mf-news": {
-      "ok": true,
-      "url": "https://www.angelone.in/news/mutual-funds",
-      "http": 200,
-      "bytes": 196098,
-      "latencyMs": 1031,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 8
-    },
-    "mutualfundsindia-nfo": {
-      "ok": true,
-      "url": "https://mfiframes.mutualfundsindia.com/MutualFundIndia/NFO.aspx",
-      "http": 200,
-      "bytes": 118313,
-      "latencyMs": 1698,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 8
     },
     "sahifund-nfo": {
       "ok": true,
       "url": "https://sahifund.com/latest-nfo-opportunities/",
       "http": 200,
       "bytes": 151470,
-      "latencyMs": 1750,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "latencyMs": 1555,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 21
+    },
+    "navindia-nfo": {
+      "ok": true,
+      "url": "https://www.navindia.com/",
+      "http": 200,
+      "bytes": 687,
+      "latencyMs": 1234,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 0
+    },
+    "indmoney-nfo": {
+      "ok": false,
+      "url": "https://www.indmoney.com/mutual-funds/nfo",
+      "error": "403 Client Error: Forbidden for url: https://www.indmoney.com/mutual-funds/nfo",
+      "latencyMs": 127,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
+    },
+    "etmoney-nfo": {
+      "ok": true,
+      "url": "https://www.etmoney.com/mutual-funds/nfo",
+      "http": 200,
+      "bytes": 201013,
+      "latencyMs": 596,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 15
+    },
+    "anandrathi-nfo": {
+      "ok": true,
+      "url": "https://anandrathi.com/nfo",
+      "http": 200,
+      "bytes": 536200,
+      "latencyMs": 1017,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 10
+    },
+    "mutualfundsindia-nfo": {
+      "ok": true,
+      "url": "https://mfiframes.mutualfundsindia.com/MutualFundIndia/NFO.aspx",
+      "http": 200,
+      "bytes": 118391,
+      "latencyMs": 1691,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 8
+    },
+    "angelone-mf-news": {
+      "ok": true,
+      "url": "https://www.angelone.in/news/mutual-funds",
+      "http": 200,
+      "bytes": 196098,
+      "latencyMs": 414,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 8
     },
     "capitalmarket-nfo": {
       "ok": true,
       "url": "https://www.capitalmarket.com/markets/mutualfund/new-fund-offering.aspx?sectionname=new-fund-offering",
       "http": 200,
-      "bytes": 152157,
-      "latencyMs": 1888,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 4
+      "bytes": 152088,
+      "latencyMs": 2558,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
+      "records": 5
+    },
+    "icicidirect-nfo": {
+      "ok": false,
+      "url": "https://www.icicidirect.com/mutual-funds/nfo",
+      "error": "404 Client Error: Not Found for url: https://www.icicidirect.com/mutual-funds/nfo",
+      "latencyMs": 2113,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "sharekhan-nfo": {
       "ok": true,
       "url": "https://www.sharekhan.com/mutual-funds/upcoming-and-current-nfo",
       "http": 200,
-      "bytes": 266618,
-      "latencyMs": 3504,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "bytes": 265188,
+      "latencyMs": 4279,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 37
-    },
-    "morningstar-nfo": {
-      "ok": true,
-      "url": "https://www.morningstar.in/nfo/nfolist.aspx",
-      "http": 200,
-      "bytes": 190974,
-      "latencyMs": 1245,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
-      "records": 0
     },
     "official-amc-web-nfo": {
       "ok": false,
       "records": 0,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "note": "Awaiting first Official AMC Watch workflow or no extractable NFO dates found."
     },
     "news-discovery-1": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22mutual+fund%22+NFO+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 110742,
-      "latencyMs": 495,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 112826,
+      "latencyMs": 416,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "news-discovery-2": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22new+fund+offer%22+mutual+fund+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 68556,
-      "latencyMs": 268,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 70718,
+      "latencyMs": 292,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "news-discovery-3": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22SIF%22+%22new+fund+offer%22+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 19133,
-      "latencyMs": 241,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 20582,
+      "latencyMs": 185,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "news-discovery-4": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22long+short+fund%22+NFO+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 32242,
-      "latencyMs": 271,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 34264,
+      "latencyMs": 250,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "news-discovery": {
       "ok": true,
-      "records": 61,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "records": 63,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "note": "Discovery leads only; not authoritative"
     },
     "nfo-consensus": {
       "ok": true,
-      "verifiedRecords": 3242,
+      "verifiedRecords": 3244,
       "watchRecords": 2,
-      "newsLeads": 61,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "newsLeads": 63,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "amfi-sif-nfo": {
       "ok": true,
       "url": "https://www.amfiindia.com/sif/new-fund-offer",
       "http": 200,
       "bytes": 159106,
-      "latencyMs": 531,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "latencyMs": 1272,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "records": 0
     },
     "amfi-sif-nav": {
@@ -309,70 +309,70 @@
       "url": "https://www.amfiindia.com/sif/latest-nav",
       "http": 200,
       "bytes": 203909,
-      "latencyMs": 582,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "latencyMs": 493,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "codes": 0
     },
     "scheme-alert-news-1": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22mutual+fund%22+%22SIP%22+%28suspend+OR+suspension+OR+stop+OR+reopen%29+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 91733,
-      "latencyMs": 370,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 89063,
+      "latencyMs": 302,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "scheme-alert-news-2": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22mutual+fund%22+%28merger+OR+merge+OR+consolidation%29+scheme+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 101873,
-      "latencyMs": 307,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 98488,
+      "latencyMs": 332,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "scheme-alert-news-3": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22mutual+fund%22+%22fundamental+attributes%22+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
       "bytes": 3595,
-      "latencyMs": 221,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "latencyMs": 155,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "scheme-alert-news-4": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22mutual+fund%22+%22fund+manager%22+%28change+OR+appointment+OR+resign%29+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 65349,
-      "latencyMs": 387,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 64341,
+      "latencyMs": 274,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "scheme-alert-news-5": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22mutual+fund%22+%22exit+load%22+change+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 41950,
-      "latencyMs": 256,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 42368,
+      "latencyMs": 293,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "scheme-alert-news-6": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22mutual+fund%22+%28subscription+OR+lumpsum%29+%28suspend+OR+resume+OR+reopen%29+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 77438,
-      "latencyMs": 334,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 74324,
+      "latencyMs": 296,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "scheme-alert-news-7": {
       "ok": true,
       "url": "https://news.google.com/rss/search?q=%22mutual+fund%22+%28renamed+OR+name+change%29+scheme+India+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
       "http": 200,
-      "bytes": 89763,
-      "latencyMs": 389,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00"
+      "bytes": 90221,
+      "latencyMs": 454,
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00"
     },
     "scheme-change-discovery": {
       "ok": true,
       "records": 100,
-      "checkedAt": "2026-12-16T14:52:04.165366+00:00",
+      "checkedAt": "2026-12-16T19:59:21.983874+00:00",
       "note": "News/search discovery only; previous valid leads retained on outage"
     }
   },
