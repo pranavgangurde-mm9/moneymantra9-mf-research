@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:59:21.983874+00:00",
+  "generatedAt": "2026-12-17T01:29:36.130231+00:00",
   "sourceDate": "2026-12-16",
   "schemeRecords": 39959,
   "activeSchemeRecords": 38141,
@@ -45,9 +45,9 @@
   },
   "assetActive": {
     "Hybrid": 1017,
-    "Debt": 7765,
+    "Debt": 7764,
     "Equity": 2430,
-    "ETF": 396,
+    "ETF": 397,
     "Other": 23959,
     "Fund of Funds": 839,
     "Solution Oriented": 145,
