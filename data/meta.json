@@ -396,6 +396,15 @@
       "records": 107,
       "checkedAt": "2026-12-17T20:40:25.542337+00:00",
       "note": "News/search discovery only; previous valid leads retained on outage"
+    },
+    "mfdata-deep": {
+      "ok": false,
+      "checkedAt": "2026-12-17T20:45:56.264080+00:00",
+      "attempted": 0,
+      "success": 0,
+      "failure": 0,
+      "preservedPrevious": true,
+      "detail": "https://mfdata.in/health HTTP 521 | https://mfdata.in/api/v1/stats HTTP 521"
     }
   },
   "buildSeedAt": "2026-08-08T08:30:00Z",
@@ -408,5 +417,5 @@
   "nfoRefreshAt": "2026-12-17T20:32:22.198679+00:00",
   "alertRefreshAt": "2026-12-17T20:32:22.198679+00:00",
   "discoveryRefreshAt": "2026-12-17T20:32:22.198679+00:00",
-  "deepLastAttemptAt": "2026-12-17T15:22:11.713430+00:00"
+  "deepLastAttemptAt": "2026-12-17T20:45:56.264080+00:00"
 }
