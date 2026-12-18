@@ -1,11 +1,11 @@
 {
-  "lastAttemptAt": "2026-12-17T20:45:56.264080+00:00",
+  "lastAttemptAt": "2026-12-18T05:53:03.365208+00:00",
   "lastRun": null,
   "batchSize": 0,
   "success": 0,
   "failure": 0,
   "sourceAvailable": false,
   "preservedPrevious": true,
-  "reason": "https://mfdata.in/health HTTP 521 | https://mfdata.in/api/v1/stats HTTP 521",
+  "reason": "https://mfdata.in/health: ConnectionError: HTTPSConnectionPool(host='mfdata.in', port=443): Max retries exceeded with url: /health (Caused by ReadTimeoutError(\"HTTPSConnectionPool(hos | https://mfdata.in/api/v1/stats: ConnectionError: HTTPSConnectionPool(host='mfdata.in', port=443): Max retries exceeded with url: /api/v1/stats (Caused by ReadTimeoutError(\"HTTPSConnectionPo",
   "policy": "External deep-data source unavailable; previous valid deep fields were retained and not relabelled as fresh."
 }
