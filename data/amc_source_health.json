@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T19:43:58.440959+00:00",
+  "generatedAt": "2026-12-19T22:56:21.106425+00:00",
   "amfiMemberRegistry": {
     "ok": true,
-    "checkedAt": "2026-12-19T19:43:58.440959+00:00",
-    "latencyMs": 1681,
+    "checkedAt": "2026-12-19T22:56:21.106425+00:00",
+    "latencyMs": 1463,
     "error": null,
     "note": "AMFI member index unavailable/unparseable; retained prior AMC registry."
   },
