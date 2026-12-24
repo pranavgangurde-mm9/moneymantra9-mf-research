@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-24T10:44:14.411689+00:00",
-  "sourceDate": "2026-12-23",
-  "schemeRecords": 39993,
-  "activeSchemeRecords": 38175,
+  "generatedAt": "2026-12-24T17:51:25.794015+00:00",
+  "sourceDate": "2026-12-25",
+  "schemeRecords": 39999,
+  "activeSchemeRecords": 38181,
   "inactiveSchemeRecords": 1818,
-  "underlyingFunds": 16600,
-  "activeUnderlyingFunds": 16287,
+  "underlyingFunds": 16603,
+  "activeUnderlyingFunds": 16290,
   "amcs": 88,
   "planAll": {
     "Direct": 13534,
     "Regular": 10369,
-    "ETF / Exchange": 392,
-    "Legacy / Other": 12546,
+    "ETF / Exchange": 394,
+    "Legacy / Other": 12550,
     "Institutional": 1718,
     "Retail": 1434
   },
   "planActive": {
     "Direct": 12733,
     "Regular": 10167,
-    "ETF / Exchange": 389,
-    "Legacy / Other": 11802,
+    "ETF / Exchange": 391,
+    "Legacy / Other": 11806,
     "Retail": 1421,
     "Institutional": 1663
   },
@@ -27,26 +27,26 @@
     "IDCW / Dividend": 19997,
     "Growth": 15357,
     "Bonus": 477,
-    "Other": 4152,
+    "Other": 4158,
     "Segregated Portfolio": 10
   },
   "optionActive": {
     "IDCW / Dividend": 18839,
     "Growth": 15072,
     "Bonus": 444,
-    "Other": 3810,
+    "Other": 3816,
     "Segregated Portfolio": 10
   },
   "schemeTypeActive": {
-    "Open Ended": 10019,
-    "Close Ended": 4821,
+    "Open Ended": 10021,
+    "Close Ended": 4825,
     "Awaiting enrichment": 23294,
     "Interval Fund": 41
   },
   "assetActive": {
     "Hybrid": 1017,
-    "Debt": 7764,
-    "Equity": 2430,
+    "Debt": 7768,
+    "Equity": 2432,
     "ETF": 399,
     "Other": 23979,
     "Fund of Funds": 843,
