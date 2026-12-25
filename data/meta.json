@@ -396,6 +396,15 @@
       "records": 101,
       "checkedAt": "2026-12-25T10:52:23.927946+00:00",
       "note": "News/search discovery only; previous valid leads retained on outage"
+    },
+    "mfdata-deep": {
+      "ok": false,
+      "checkedAt": "2026-12-25T15:58:09.999062+00:00",
+      "attempted": 0,
+      "success": 0,
+      "failure": 0,
+      "preservedPrevious": true,
+      "detail": "https://mfdata.in/health: ConnectionError: HTTPSConnectionPool(host='mfdata.in', port=443): Max retries exceeded with url: /health (Caused by ReadTimeoutError(\"HTTPSConnectionPool(hos | https://mfdata.in/api/v1/stats: ConnectionError: HTTPSConnectionPool(host='mfdata.in', port=443): Max retries exceeded with url: /api/v1/stats (Caused by ReadTimeoutError(\"HTTPSConnectionPo"
     }
   },
   "buildSeedAt": "2026-08-08T08:30:00Z",
@@ -408,5 +417,5 @@
   "nfoRefreshAt": "2026-12-25T08:56:37.242934+00:00",
   "alertRefreshAt": "2026-12-25T08:56:37.242934+00:00",
   "discoveryRefreshAt": "2026-12-25T08:56:37.242934+00:00",
-  "deepLastAttemptAt": "2026-12-25T06:59:48.372162+00:00"
+  "deepLastAttemptAt": "2026-12-25T15:58:09.999062+00:00"
 }
